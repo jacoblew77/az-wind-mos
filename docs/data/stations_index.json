@@ -1,5 +1,5 @@
 {
-  "model_updated_utc": "2026-12-31T23:45:46.727534+00:00",
+  "model_updated_utc": "2027-01-01T07:18:24.673007+00:00",
   "default_model_key": "hrrr",
   "primary_target": "roll3h",
   "available_targets": [
@@ -18,8 +18,8 @@
     "hrrr": {
       "model_key": "hrrr",
       "source_tier": "virtual",
-      "run_init_utc": "2026-12-31T18:00:00+00:00",
-      "run_cycle_z": "18Z",
+      "run_init_utc": "2027-01-01T00:00:00+00:00",
+      "run_cycle_z": "00Z",
       "horizon_hours": 48,
       "raw_gust_is_real": true,
       "bufkit_matched": true,
@@ -28,8 +28,8 @@
     "gfs": {
       "model_key": "gfs",
       "source_tier": "virtual",
-      "run_init_utc": "2026-12-31T18:00:00+00:00",
-      "run_cycle_z": "18Z",
+      "run_init_utc": "2027-01-01T00:00:00+00:00",
+      "run_cycle_z": "00Z",
       "horizon_hours": 120,
       "raw_gust_is_real": false,
       "bufkit_matched": true,
@@ -45,8 +45,8 @@
       "elevation_m": 3522.0,
       "network_group": "MOUNTAIN_MESONET",
       "station_role": "summit_ridge",
-      "latest_obs_gust_mph": 26.3,
-      "peak_forecast_gust_mph": 40.5,
+      "latest_obs_gust_mph": 22.3,
+      "peak_forecast_gust_mph": 45.7,
       "station_metrics": {
         "hrrr": {
           "subhourly": {
@@ -218,8 +218,8 @@
       "elevation_m": 2137.0,
       "network_group": "ASOS",
       "station_role": "airport_valley",
-      "latest_obs_gust_mph": 19.0,
-      "peak_forecast_gust_mph": 49.1,
+      "latest_obs_gust_mph": 0.0,
+      "peak_forecast_gust_mph": 57.6,
       "station_metrics": {
         "hrrr": {
           "subhourly": {
